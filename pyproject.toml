@@ -12,7 +12,10 @@ dependencies = [
     "tqdm>=4.66",
     "pydantic>=2.7",
     "pydantic-settings>=2.14.2",
-    "arize-phoenix>=16.0.0",
+    # Phoenix runs separately; avoid server-only dependencies such as orjson.
+    "arize-phoenix-client>=3.7.0",
+    "arize-phoenix-otel>=0.17.2",
+    "openinference-instrumentation-openai>=0.1.49",
     "pandas>=2.2",
     "python-dotenv>=1.0.1",
     "wasabi>=1.1.3",
